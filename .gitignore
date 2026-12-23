@@ -1,0 +1,7 @@
+# Your drafts, the papers you add, downloads and reports never leave this Mac.
+drafts/
+papers/
+cache/
+reports/
+.env
+node_modules/

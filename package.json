@@ -1,0 +1,17 @@
+{
+  "name": "citecheck",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Does the paper you cite really say that? Checks each citation in a draft against the cited paper, with quotes that are checked.",
+  "scripts": {
+    "test": "node --test lib/"
+  },
+  "bin": {
+    "citecheck": "bin/citecheck.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
